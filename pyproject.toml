@@ -113,7 +113,7 @@ utils = [
 ]
 dev = [
     "setuptools>=83.0.0,<84",
-    "tensorboard>=2.21.0",
+    "tensorboard>=2.22.0",
 ]
 
 
